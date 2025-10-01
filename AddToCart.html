@@ -16,7 +16,7 @@
 
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
     <div class="container">
-      <a class="navbar-brand" href="index.html">
+      <a class="navbar-brand" 'href="index' + $matches[2]">
         <img src="./front page/LOGO.png" alt="vinegarfood" style="width: 140px; height: 55px;">
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -25,7 +25,7 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto text-center">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" 'href="index' + $matches[2]">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="AboutUs.html">About Us</a></li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="mealsDropdown" role="button" data-bs-toggle="dropdown"
@@ -94,7 +94,7 @@
     <div class="container">
       <div class="row gy-4">
         <div class="col-lg-4 col-md-6">
-          <a class="navbar-brand" href="Index.html"><img src="./front page/LOGO.png" alt="vinegarfood"
+          <a class="navbar-brand" 'href="index' + $matches[2]"><img src="./front page/LOGO.png" alt="vinegarfood"
               style="width: 200px; height: 75px;"></a>
           <p style="font-size: 16px;">
             Experience world-class cuisine in an elegant setting. Our chefs create
@@ -115,7 +115,7 @@
         <div class="col-lg-4 col-md-6">
           <h5 class="footer-title">Quick Links</h5>
           <ul class="footer-links list-unstyled">
-            <li><a href="Index.html">Home</a></li>
+            <li><a 'href="index' + $matches[2]">Home</a></li>
             <li><a href="AboutUs.html">About Us</a></li>
             <li><a href="Gallery.html">Gallery</a></li>
             <li><a href="Contact.html">Contact Us</a></li>
@@ -218,3 +218,7 @@
 </body>
 
 </html>
+
+
+
+
